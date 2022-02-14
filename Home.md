@@ -1,7 +1,9 @@
 Welcome to the InteriorWallDecorations wiki!
+# Gallery
+[Gallery Page](https://github.com/stmSantana/InteriorWallDecorations/wiki/Gallery)
 
-# Gear names
 
+# Gear Names
 ## Calendar
 - GEAR_WallCalA ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallCalA.jpg)
 
