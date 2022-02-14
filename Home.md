@@ -1,5 +1,5 @@
 Welcome to the InteriorWallDecorations wiki!
-![ABC](Images/ico_GearItem__WallCalA.jpg)
+![ABC](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallCalA.jpg)
 # Gear names
 
 ## Calendar
