@@ -5,10 +5,10 @@ Welcome to the InteriorWallDecorations wiki!
 
 # Gear Names
 ## Calendar
-- GEAR_WallCalA ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallCalA.jpg)
+- GEAR_WallCalA ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallCalA.jpg) (add wallcala)
 
 ## Picture Frame
-- GEAR_WallFrameB ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallFrameB.jpg)
+- GEAR_WallFrameB ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallFrameB.jpg) (add wallframeb)
 - GEAR_WallFrameG ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallFrameG.jpg)
 - GEAR_WallFrameR ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallFrameR.jpg)
 
