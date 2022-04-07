@@ -4,6 +4,20 @@ Welcome to the InteriorWallDecorations wiki!
 
 
 # Gear Names
+
+## (v1.4) Items for My pictures
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicCalA.png)    WallMyPicCalA
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicCalB.png)    WallMyPicCalB
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicCalC.png)    WallMyPicCalC
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicFrameB.png)  WallMyPicFrameB
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicFrameG.png)  WallMyPicFrameG
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicFrameR.png)  WallMyPicFrameR
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicPosterA.png) WallMyPicPosterA
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicPosterB.png) WallMyPicPosterB
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicPosterC.png) WallMyPicPosterC
+
+
+
 ## Calendar
 - GEAR_WallCalA ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallCalA.jpg) (add wallcala)
 
