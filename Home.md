@@ -6,7 +6,7 @@ Welcome to the InteriorWallDecorations wiki!
 # Gear Names
 
 ## (v1.4) Items for My pictures
-- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicCalA.png)    WallMyPicCalA (Mods\WallMyPictures\c00a.png) (add WallMyPicCalA)
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicCalA.png)    WallMyPicCalA --- (Mod's DLL replaces this image with an **Mods\WallMyPictures\c00a.png**) (add WallMyPicCalA)
 - ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicCalB.png)    WallMyPicCalB  (Mods\WallMyPictures\c00b.png)
 - ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicCalC.png)    WallMyPicCalC  (Mods\WallMyPictures\c00c.png)
 - ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicFrameB.png)  WallMyPicFrameB  (Mods\WallMyPictures\f00b.png)
