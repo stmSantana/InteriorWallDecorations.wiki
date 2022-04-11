@@ -6,15 +6,15 @@ Welcome to the InteriorWallDecorations wiki!
 # Gear Names
 
 ## (v1.4) Items for My pictures
-- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicCalA.png)    WallMyPicCalA
-- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicCalB.png)    WallMyPicCalB
-- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicCalC.png)    WallMyPicCalC
-- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicFrameB.png)  WallMyPicFrameB
-- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicFrameG.png)  WallMyPicFrameG
-- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicFrameR.png)  WallMyPicFrameR
-- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicPosterA.png) WallMyPicPosterA
-- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicPosterB.png) WallMyPicPosterB
-- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicPosterC.png) WallMyPicPosterC
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicCalA.png)    WallMyPicCalA (Mods\WallMyPictures\c00a.png) (add WallMyPicCalA)
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicCalB.png)    WallMyPicCalB  (Mods\WallMyPictures\c00b.png)
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicCalC.png)    WallMyPicCalC  (Mods\WallMyPictures\c00c.png)
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicFrameB.png)  WallMyPicFrameB  (Mods\WallMyPictures\f00b.png)
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicFrameG.png)  WallMyPicFrameG (Mods\WallMyPictures\f00g.png)
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicFrameR.png)  WallMyPicFrameR (Mods\WallMyPictures\f00r.png)
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicPosterA.png) WallMyPicPosterA (Mods\WallMyPictures\p00a.png)
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicPosterB.png) WallMyPicPosterB (Mods\WallMyPictures\p00b.png)
+- ![](https://github.com/stmSantana/InteriorWallDecorations/blob/main/Images/ico_GearItem__WallMyPicPosterC.png) WallMyPicPosterC (Mods\WallMyPictures\p00c.png)
 
 
 
